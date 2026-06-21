@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* 
+  In v4, I define custom colors directly in CSS using the @theme block.
+  This replaces the old 'tailwind.config.js' extend section.
+*/
+@theme {
+  --color-background: #020617;
+  --color-card: #0f172a;
+  --color-accent: #38bdf8;
+}
+
+/* Applying the background to the whole app */
+@layer base {
+  body {
+    @apply bg-background text-slate-200;
+    margin: 0;
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  }
+}
